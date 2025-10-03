@@ -1,0 +1,5 @@
+{
+  "login": "https://68de5daad7b591b4b78f4712.mockapi.io/music/music",
+  "signUp": "https://68de5daad7b591b4b78f4712.mockapi.io/music/createUser",
+  "logout": "v1/services/user/logout/"
+}
